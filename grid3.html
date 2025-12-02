@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 8</title>
+    <link rel="stylesheet" href="grid3.css" class="style" />
+  </head>
+  <body>
+    <button onclick='switchStyle()' style='position: absolute; top:0; right:0;'>Style</button>
+    
+    <img src='https://cdn.imgchest.com/files/w7pjcwjz37p.png' style='position: absolute; top:0; left:0;z-index:-1'>
+    <div class="container">
+      <div class="box1">1</div>
+      <div class="box2">2</div>
+      <div class="box3">3</div>
+      <div class="box4">4</div>
+      <div class="box5">5
+        <button class="news-btn">
+          ВСЕ НОВОСТИ
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="14" width="3" height="7"></rect>
+              <rect x="9" y="10" width="3" height="11"></rect>
+              <rect x="15" y="6" width="3" height="15"></rect>
+            </svg>
+        </button>
+
+          <ul>
+              <li class="spec-project">СПЕЦПРОЕКТЫ</li>
+              <li class="call-center">CALL-ЦЕНТР</li>
+              <li class="useful">ПОЛЕЗНОЕ</li>
+              <li class="history">ИСТОРИИ</li>
+          </ul>
+        </div>
+      <div class="box6">6</div>
+    </div>
+
+    <script>
+        function switchStyle() {
+            let style = document.querySelector('.style');
+            if (style.getAttribute('href') == 'grid3.css') {
+                style.setAttribute('href', 'grid2.css');
+            } else {
+                style.setAttribute('href', 'grid3.css');
+            }
+        }
+</script>
+</body> 
+  </body>
+</html>

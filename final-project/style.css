@@ -5,6 +5,16 @@
     box-sizing: border-box;
 }
 
+html, body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
 .container {
     display: grid;
 
@@ -437,5 +447,8 @@ ul  {
 
     .footer-menu {
         align-items: center;
+    }
+    .social-icons {
+        justify-content: center;
     }
 }
